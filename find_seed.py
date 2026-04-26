@@ -4,7 +4,7 @@ import zstandard as zstd
 
 
 
-# USAGE: python .\find_seed.py ".\hexdump-tops.txt"
+# USAGE: python .\find_seed.py ".\hexdump-server.txt"
 
 def decode_varint(data, offset):
     result = 0
