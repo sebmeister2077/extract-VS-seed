@@ -39,12 +39,6 @@ Run with your dump file:
 python .\find_seed.py .\your-hexdump.txt
 ```
 
-Or run against the included sample:
-
-```powershell
-python .\find_seed.py .\hexdump-tops.txt
-```
-
 ## Expected Output
 
 If successful, output includes something like:
