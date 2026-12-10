@@ -1,4 +1,4 @@
-# Extracting Vintage Story World Seed from Server Traffic
+# Extracting Vintage Story World Seed from Server Traffic (Before 1.22.7)
 
 Small utility script to extract a Vintage Story world seed from captured server traffic.
 
